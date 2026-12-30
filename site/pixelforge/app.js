@@ -1,0 +1,6 @@
+const c=document.querySelector("#art"),x=c.getContext("2d"),colors=["#211b2c","#ff6b6b","#ffb86b","#ffe66d","#8ce99a","#4dabf7","#9775fa","#ffffff"],pal=document.querySelector("#palette");let color=colors[0],drawing=false;
+colors.forEach((v,i)=>{const b=document.createElement("button");b.style.background=v;b.title=v;b.className=i===0?"selected":"";b.onclick=()=>{color=v;pal.querySelectorAll("button").forEach(z=>z.classList.remove("selected"));b.classList.add("selected")};pal.append(b)});
+x.fillStyle="#ffffff";x.fillRect(0,0,320,320);
+function paint(e){const r=c.getBoundingClientRect(),px=Math.floor((e.clientX-r.left)/r.width*20),py=Math.floor((e.clientY-r.top)/r.height*20);if(px<0||py<0||px>19||py>19)return;x.fillStyle=color;x.fillRect(px*16,py*16,16,16)}
+c.addEventListener("pointerdown",e=>{drawing=true;c.setPointerCapture(e.pointerId);paint(e)});c.addEventListener("pointermove",e=>{if(drawing)paint(e)});c.addEventListener("pointerup",()=>drawing=false);c.addEventListener("pointercancel",()=>drawing=false);
+document.querySelector("#clear").onclick=()=>{x.fillStyle="#fff";x.fillRect(0,0,320,320)};document.querySelector("#download").onclick=()=>{const a=document.createElement("a");a.download="pixelforge.png";a.href=c.toDataURL("image/png");a.click()};
