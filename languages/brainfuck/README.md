@@ -1,0 +1,1 @@
+A compact interpreter with bracket validation, a 30,000-cell tape and a 10-million-instruction safety limit. Build from the repository root; pass `languages/brainfuck/examples/hello.bf` as its argument.
