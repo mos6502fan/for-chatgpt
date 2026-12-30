@@ -1,6 +1,6 @@
 const projects=[
-{title:"Maze Lab",icon:"🧩",category:"Browser",description:"Generate perfect mazes with randomized depth-first search.",url:"../web/maze-lab/",tag:"JAVASCRIPT · CANVAS"},
-{title:"Bytebeat Lab",icon:"🎛️",category:"Browser",description:"Turn bitwise formulas into algorithmic audio in your browser.",url:"../web/bytebeat/",tag:"JAVASCRIPT · WEB AUDIO"},
+{title:"Maze Lab",icon:"🧩",category:"Browser",description:"Generate perfect mazes with randomized depth-first search.",url:"maze-lab/",tag:"JAVASCRIPT · CANVAS"},
+{title:"Bytebeat Lab",icon:"🎛️",category:"Browser",description:"Turn bitwise formulas into algorithmic audio in your browser.",url:"bytebeat/",tag:"JAVASCRIPT · WEB AUDIO"},
 {title:"TinyOS Lab",icon:"🖥️",category:"Systems",description:"Host-side OS simulator with a page allocator and kernel monitor.",url:"https://github.com/mos6502fan/for-chatgpt/tree/main/systems/tinyos",tag:"C++20"},
 {title:"hexview",icon:"🔬",category:"Tools",description:"Inspect binary files in hexadecimal and ASCII.",url:"https://github.com/mos6502fan/for-chatgpt/tree/main/tools/hexview",tag:"C++20"},
 {title:"Brainfuck",icon:"🧠",category:"Languages",description:"A bounded interpreter for the tiny esoteric language.",url:"https://github.com/mos6502fan/for-chatgpt/tree/main/languages/brainfuck",tag:"C++20"},
