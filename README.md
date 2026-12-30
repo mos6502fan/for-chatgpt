@@ -1,18 +1,21 @@
-# TinyOS Lab
+# The Workshop
 
-An educational operating-systems laboratory written in **C++20**.
+A growing collection of small, self-contained software projects, tools, simulations and browser experiments.
 
-The first milestone is a portable host-side kernel simulator so its core ideas can be built and tested with ordinary CMake and MSVC on Windows. It is **not yet a bootable operating system**; hardware boot, interrupts, and device drivers are planned milestones.
+**Live gallery:** https://mos6502fan.github.io/for-chatgpt/
 
-## Current features
+| Area | Contents |
+|---|---|
+| `systems/` | TinyOS Lab, a host-side OS simulator |
+| `tools/` | Binary inspection tools |
+| `languages/` | Esoteric language experiments |
+| `simulations/` | Cellular automata |
+| `web/` | Interactive browser toys |
+| `python/` | Python utilities |
+| `go/` | Go experiments |
+| `rust/` | Rust experiments |
 
-- Fixed-size page-based physical memory model
-- Page allocation and release with validation
-- Small interactive kernel-monitor shell
-- Automated tests for memory management
-- CMake build; MSVC, GCC, and Clang
-
-## Build
+## Build C++ projects
 
 ```powershell
 cmake -S . -B build
@@ -20,34 +23,6 @@ cmake --build build --config Debug
 ctest --test-dir build -C Debug --output-on-failure
 ```
 
-Run the monitor:
+Python tests: `python -m unittest discover -s python -p "test_*.py" -v`.
 
-```powershell
-build\Debug\tinyos.exe
-```
-
-Commands: `help`, `mem`, `alloc`, `free <page-id>`, `clear`, `exit`.
-
-## Mini-projects
-
-The repository also contains independent experiments in [`mini-projects/`](mini-projects/README.md): a hex viewer, a Brainfuck interpreter, and a terminal implementation of Conway's Game of Life. Each has its own CMake project and can be built separately.
-
-## Roadmap
-
-1. [x] Physical page allocator model
-2. [x] Kernel monitor shell
-3. [ ] Process and cooperative scheduler model
-4. [ ] Virtual address spaces and paging model
-5. [ ] Interrupt and device abstractions
-6. [ ] Optional bootable x86_64 target
-
-## Design principles
-
-- Keep the first implementation small and understandable.
-- Test kernel subsystems independently of the shell.
-- Make the simulator portable before introducing architecture-specific code.
-- Clearly distinguish simulation from real hardware/kernel functionality.
-
-## License
-
-MIT. See [LICENSE](LICENSE).
+Every project has its own instructions. TinyOS is a host-side simulator, not a bootable OS. MIT licensed; see [LICENSE](LICENSE).
