@@ -1,0 +1,14 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>TinyOS Lab — The Workshop</title><link rel="stylesheet" href="style.css"><body><nav><a href="../../">← WORKSHOP</a><span>KERNEL STUDIES / 001</span></nav><main><p class="tag">SYSTEMS PROGRAMMING · C++20</p><h1>TinyOS<br><i>Lab.</i></h1><p class="lead">A tiny operating-system laboratory. Learn how physical memory, page allocation and a kernel monitor fit together.</p><div class="terminal"><div class="dots">● ● ● <span>tinyos — monitor</span></div><pre>V86 / TINYOS LAB v0.1
+physical memory:  1 MiB
+page size:        4096 bytes
+free pages:       256
+
+tinyos&gt; alloc 2
+allocated pages: 2
+handle: #1
+
+tinyos&gt; mem
+used: 2 / 256 pages
+free: 254 pages
+
+tinyos&gt; _</pre></div><h2>Inside the lab</h2><p>Physical page allocator, allocation handles, double-free protection and a command-line monitor. This is a host-side simulator, not a bootable operating system.</p><a class="source" href="https://github.com/mos6502fan/for-chatgpt/tree/main/systems/tinyos">Browse source ↗</a></main></body></html>
