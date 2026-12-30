@@ -1,0 +1,7 @@
+const canvas=document.querySelector("#maze"),ctx=canvas.getContext("2d"),slider=document.querySelector("#size"),output=document.querySelector("#sizeValue");
+slider.addEventListener("input",()=>output.value=output.textContent=slider.value+" × "+slider.value);
+document.querySelector("#generate").addEventListener("click",generate);
+function generate(){const n=+slider.value,cell=20;canvas.width=canvas.height=n*cell;const g=Array.from({length:n},()=>Array.from({length:n},()=>({w:[1,1,1,1],seen:false}))),dirs=[[-1,0,0,2],[0,1,1,3],[1,0,2,0],[0,-1,3,1]],stack=[[0,0]];g[0][0].seen=true;
+while(stack.length){const[y,x]=stack[stack.length-1],choices=dirs.filter(([dy,dx])=>g[y+dy]?.[x+dx]&&!g[y+dy][x+dx].seen);if(!choices.length){stack.pop();continue}const[dy,dx,w,b]=choices[Math.floor(Math.random()*choices.length)],next=g[y+dy][x+dx];g[y][x].w[w]=0;next.w[b]=0;next.seen=true;stack.push([y+dy,x+dx])}
+ctx.fillStyle="#182331";ctx.fillRect(0,0,canvas.width,canvas.height);ctx.strokeStyle="#a6f36a";ctx.lineWidth=2;ctx.beginPath();g.forEach((row,y)=>row.forEach((c,x)=>{const px=x*cell,py=y*cell;if(c.w[0]){ctx.moveTo(px,py);ctx.lineTo(px+cell,py)}if(c.w[1]){ctx.moveTo(px+cell,py);ctx.lineTo(px+cell,py+cell)}if(c.w[2]){ctx.moveTo(px+cell,py+cell);ctx.lineTo(px,py+cell)}if(c.w[3]){ctx.moveTo(px,py+cell);ctx.lineTo(px,py)}}));ctx.stroke();ctx.fillStyle="#f8d477";ctx.fillRect(3,3,cell-6,cell-6);ctx.fillStyle="#ff8b8b";ctx.fillRect((n-1)*cell+3,(n-1)*cell+3,cell-6,cell-6)}
+generate();
