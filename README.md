@@ -28,6 +28,10 @@ build\Debug\tinyos.exe
 
 Commands: `help`, `mem`, `alloc`, `free <page-id>`, `clear`, `exit`.
 
+## Mini-projects
+
+The repository also contains independent experiments in [`mini-projects/`](mini-projects/README.md): a hex viewer, a Brainfuck interpreter, and a terminal implementation of Conway's Game of Life. Each has its own CMake project and can be built separately.
+
 ## Roadmap
 
 1. [x] Physical page allocator model
