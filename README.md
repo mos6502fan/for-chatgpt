@@ -2,18 +2,28 @@
 
 A growing collection of small, self-contained software projects, tools, simulations and browser experiments.
 
-**Live gallery:** https://mos6502fan.github.io/for-chatgpt/
+**[Open the live project gallery](https://mos6502fan.github.io/for-chatgpt/)** — every project has its own page and visual identity.
+
+## Projects
 
 | Area | Contents |
 |---|---|
 | `systems/` | TinyOS Lab, a host-side OS simulator |
-| `tools/` | Binary inspection tools |
-| `languages/` | Esoteric language experiments |
-| `simulations/` | Cellular automata |
-| `web/` | Interactive browser toys |
-| `python/` | Python utilities |
-| `go/` | Go experiments |
-| `rust/` | Rust experiments |
+| `tools/` | hexview, binary inspection |
+| `languages/` | Brainfuck interpreter |
+| `simulations/` | Conway's Game of Life |
+| `python/` | jsonfmt and dupefind |
+| `go/` | tinyserve, static file server |
+| `rust/` | wordfreq, text analysis |
+| `site/` | Project gallery and interactive browser apps |
+
+### Browser playgrounds
+
+- [Maze Lab](https://mos6502fan.github.io/for-chatgpt/maze-lab/)
+- [Bytebeat Lab](https://mos6502fan.github.io/for-chatgpt/bytebeat/)
+- [PixelForge](https://mos6502fan.github.io/for-chatgpt/pixelforge/)
+- [Orbitarium](https://mos6502fan.github.io/for-chatgpt/orbitarium/)
+- [TypeSprint](https://mos6502fan.github.io/for-chatgpt/typesprint/)
 
 ## Build C++ projects
 
